@@ -10,3 +10,6 @@ jobs:
       - name: download the code
         uses: actions/checkout@v2
       - name: show the files
+        uses: list the files
+      - name: fist test
+        uses: echo "Hello World"
